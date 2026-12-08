@@ -68,7 +68,8 @@ It aims to reduce the difficulty students face while exploring colleges and sele
 
 ## 👥 Project Contributors
 
-This project was developed collaboratively as part of an academic group project.
+Developed collaboratively as an academic group project.
+
 ---
 
 **Project:** Rankify – Data-Driven MHT-CET Counselling Portal  
